@@ -1,0 +1,84 @@
+/* Minimal dark trading-terminal theme */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  color-scheme: dark;
+  color: #e2e8f0;
+  background-color: #0f1117;
+}
+
+body { background: #0f1117; }
+
+/* Layout helpers */
+.layout { display: flex; height: 100vh; overflow: hidden; }
+.sidebar {
+  width: 220px; min-width: 220px; background: #161b22; border-right: 1px solid #21262d;
+  display: flex; flex-direction: column; overflow-y: auto;
+}
+.sidebar-title { padding: 16px 12px 8px; font-size: 11px; letter-spacing: .08em;
+  text-transform: uppercase; color: #6e7681; }
+.sidebar-btn {
+  display: block; width: 100%; padding: 8px 12px; text-align: left;
+  background: none; border: none; border-left: 3px solid transparent;
+  color: #8b949e; cursor: pointer; font-family: inherit; font-size: 13px;
+}
+.sidebar-btn:hover { background: #21262d; color: #e2e8f0; }
+.sidebar-btn.active { border-left-color: #58a6ff; color: #e2e8f0; background: #21262d; }
+.main { flex: 1; overflow-y: auto; padding: 24px; }
+
+/* Typography */
+h2 { font-size: 18px; margin-bottom: 4px; color: #f0f6fc; }
+h3 { font-size: 14px; margin-bottom: 8px; color: #c9d1d9; }
+.lab-description { color: #8b949e; margin-bottom: 24px; font-size: 12px; font-family: sans-serif; }
+.section { margin-bottom: 32px; }
+
+/* Cards / panels */
+.card { background: #161b22; border: 1px solid #21262d; border-radius: 6px; padding: 16px; }
+.card + .card { margin-top: 12px; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th { text-align: left; padding: 8px; border-bottom: 1px solid #21262d; color: #6e7681; font-weight: 500; }
+td { padding: 8px; border-bottom: 1px solid #161b22; }
+tr:hover td { background: #161b22; }
+
+/* Forms */
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+label { display: block; font-size: 11px; color: #6e7681; margin-bottom: 4px; }
+input, select {
+  width: 100%; background: #0d1117; border: 1px solid #21262d; border-radius: 4px;
+  color: #e2e8f0; padding: 6px 10px; font-family: inherit; font-size: 13px;
+}
+input:focus, select:focus { outline: none; border-color: #58a6ff; }
+
+/* Buttons */
+.btn { padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer; font-family: inherit;
+  font-size: 13px; font-weight: 600; }
+.btn-buy { background: #238636; color: #fff; }
+.btn-buy:hover { background: #2ea043; }
+.btn-sell { background: #da3633; color: #fff; }
+.btn-sell:hover { background: #f85149; }
+.btn-ghost { background: #21262d; color: #c9d1d9; }
+.btn-ghost:hover { background: #30363d; }
+
+/* Price colors */
+.up { color: #3fb950; }
+.down { color: #f85149; }
+.muted { color: #6e7681; }
+.badge { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+.badge-buy { background: #0d4d20; color: #3fb950; }
+.badge-sell { background: #4d1010; color: #f85149; }
+
+/* Status */
+.loading { color: #6e7681; padding: 16px 0; }
+.error { color: #f85149; padding: 8px; background: #300a0a; border-radius: 4px; }
+.empty-state { color: #6e7681; padding: 24px 0; text-align: center; font-size: 12px; }
+
+/* Flex/grid utils */
+.flex { display: flex; gap: 8px; align-items: center; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+.mb-8 { margin-bottom: 8px; }
+.mb-16 { margin-bottom: 16px; }

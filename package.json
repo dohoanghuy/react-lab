@@ -1,0 +1,10 @@
+{
+    "name": "react-lab",
+    "private": true,
+    "version": "0.0.0",
+    "description": "React + GraphQL learning lab — from backend dev to React expert",
+    "scripts": {
+        "lab:01": "pnpm --filter 01-react-core dev",
+        "lab:02": "pnpm --filter 02-routing-query dev"
+    }
+}

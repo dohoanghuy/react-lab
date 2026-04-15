@@ -1,0 +1,4 @@
+packages:
+  - "labs/*"
+  - "capstone/apps/*"
+  - "capstone/packages/*"
